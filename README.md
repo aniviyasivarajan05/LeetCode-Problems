@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0048-rotate-image](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0048-rotate-image) |
 | [1872-stone-game-viii](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/1927-sum-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/aniviyaksivarajan2005-coder/LeetCode-Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Counting Sort
